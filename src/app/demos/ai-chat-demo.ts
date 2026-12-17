@@ -124,8 +124,8 @@ export class AiChatDemo {
       role: 'assistant',
       author: 'shadcn-ng Copilot',
       text: 'Run the copy-and-own CLI from your workspace root. It automatically resolves registry dependencies and rewrites relative utility imports:',
-      code: 'npm i @ngx-shadcn/ui
-npx @ngx-shadcn/ui add data-table chart message-scroller',
+      code: `npm i @ngx-shadcn/ui
+npx @ngx-shadcn/ui add data-table chart message-scroller`,
     },
   ]);
 
