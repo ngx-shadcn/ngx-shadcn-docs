@@ -1,0 +1,8 @@
+@import "./theme.css";
+/* Scan the installed npm package so Tailwind CSS v4 generates all component utilities */
+@source "../node_modules/@ngx-shadcn/ui";
+@source "./";
+
+html {
+  scroll-behavior: smooth;
+}
